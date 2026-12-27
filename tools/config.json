@@ -1,0 +1,33 @@
+{
+ "n": 4891,
+ "name": "Runways & Shows Organizer",
+ "function": "runways & shows organizer with cards, collections, records and shared responsibilities",
+ "palette": "#fb8500",
+ "layout": "atelier",
+ "port": 48910,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (runway show plans)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 104 L52 40 M86 104 L68 40 M52 40 h16\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"26\" r=\"9\" fill=\"#fb8500\"/><path d=\"M24 104 h72\" stroke=\"#fb8500\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
